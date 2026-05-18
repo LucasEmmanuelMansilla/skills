@@ -1,0 +1,16 @@
+import React from 'react';
+import useFeatureFlags from '@/core/FeatureFlags/useFeatureFlags';
+import __FEATURE__Screen from './__FEATURE__Screen';
+import Legacy__FEATURE__Screen from './Legacy__FEATURE__Screen';
+
+const __FEATURE__ScreenController: React.FC = () => {
+  const [newDesign] = useFeatureFlags(['New__FEATURE__Design' as 'NewCatalogDesign']);
+
+  return newDesign.isEnabled ? (
+    <__FEATURE__Screen />
+  ) : (
+    <Legacy__FEATURE__Screen />
+  );
+};
+
+export default __FEATURE__ScreenController;

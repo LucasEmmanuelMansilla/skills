@@ -1,0 +1,17 @@
+import React from 'react';
+import { createNativeStackNavigator } from '@react-navigation/native-stack';
+import __FEATURE__ScreenController from '@/screens/__FEATURE__/__FEATURE__ScreenController';
+
+const Stack = createNativeStackNavigator();
+
+const __FEATURE__Navigator: React.FC = () => (
+  <Stack.Navigator>
+    <Stack.Screen
+      name="__FEATURE__"
+      component={__FEATURE__ScreenController}
+      options={{ title: '__FEATURE__' }}
+    />
+  </Stack.Navigator>
+);
+
+export default __FEATURE__Navigator;

@@ -1,0 +1,16 @@
+import { useCallback } from 'react';
+import { useAppDispatch } from '@/stores/global';
+
+interface Use__FEATURE__Return {
+  doAction: () => Promise<void>;
+}
+
+export const use__FEATURE__ = (): Use__FEATURE__Return => {
+  const dispatch = useAppDispatch();
+
+  const doAction = useCallback(async () => {
+    // implement
+  }, [dispatch]);
+
+  return { doAction };
+};
